@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+
+:root {
+    /* ## Colors */
+
+    --Green-500: hsl(171, 66%, 44%);
+    --Blue-100: hsl(233, 100%, 69%);
+
+    /* ### Neutral */
+
+    --Gray-700: hsl(210, 10%, 33%);
+    --Gray-500: hsl(201, 11%, 66%);
+
+    /* ## Typography */
+
+    --Font-size: 18px;
+
+    /* ### Fonts */
+
+    /* - Family: [Bai Jamjuree](https://fonts.google.com/specimen/Bai+Jamjuree) - Weights: 400, 600 */
+
+
+    /* ## Icons */
+    /* For the social icons, you can use the SVGs provided or a font icon library. Some font icon library suggestions can be found below: */
+
+    /* - [Font Awesome](https://fontawesome.com) - [IcoMoon](https://icomoon.io) - [Ionicons](https://ionicons.com) */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Bai Jamjuree", sans-serif;
+    font-style: normal;
+    line-height: 1.5;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.container {
+    background-image: url("/images/bg-header-desktop.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+}
+
+h1,
+h3,
+h5 {
+    color: var(--Gray-700);
+}
+
+p {
+    color: var(--Gray-500);
+}
+
+.header {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.header .cmn-para {
+    width: 545px;
+    text-align: center;
+}
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.logo-head {
+    font-size: 36px;
+}
+
+.cmn-head {
+    font-size: 24px;
+}
+
+.btn-grp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.btn-grp button {
+    border: none;
+    height: 50px;
+    font-size: 16px;
+    width: 235px;
+    border-radius: 25px;
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ios {
+    border-bottom: 3px solid powderblue;
+    background-color: var(--Green-500);
+}
+
+.btn-ios:hover {
+    background-color: hsl(171deg 66% 44% / 50%);
+}
+
+.btn-mac {
+    border-bottom: 3px solid cornflowerblue;
+    background-color: var(--Blue-100);
+}
+
+.btn-mac:hover {
+    background-color: hsl(233deg 100% 69% / 50%);
+}
+
+.art-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 90px;
+}
+
+.art-1 .cmn-para {
+    width: 620px;
+    text-align: center;
+}
+
+.cmn-para {
+    margin-bottom: 45px;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.left-img {
+    height: 500px;
+}
+
+.right-cont {
+    height: 400px;
+    padding: 50px;
+}
+
+.cmn-right-cont-1,
+.cmn-right-cont-2,
+.cmn-right-cont-3 {
+    height: 75px;
+    margin-bottom: 10px;
+}
+
+.sm-head {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.sm-para {
+    font-size: 14px;
+    width: 350px;
+}
+
+.art-2 {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.art-2 .cmn-head,
+.art-3 .cmn-head,
+.art-4 .cmn-head {
+    margin-bottom: 20px;
+}
+
+.art-2 .cmn-para {
+    width: 630px;
+    text-align: center;
+}
+
+.dev-img {
+    height: 500px;
+}
+
+.art-3 {
+    height: 60vh;
+    text-align: center;
+}
+
+.conts {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 50px;
+}
+
+.img-grps {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.art-4 {
+    height: 35vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.art-4 .cmn-para {
+    width: 600px;
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 95px;
+    background-color: lightgrey;
+}
+
+.foot-grp {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.social-icons {
+    padding: 0 10px;
+    transition: filter 0.3s ease;
+    cursor: pointer;
+}
+
+.sm-logo {
+    height: 60px;
+}
+
+a:hover {
+    color: var(--Green-500);
+    cursor: pointer;
+}
+
+.social-icons:hover {
+    filter: brightness(0) saturate(100%) invert(61%) sepia(25%) saturate(943%) hue-rotate(121deg) brightness(91%) contrast(110%);
+}
+
+@media(max-width:426px) {
+    .container {
+        background-image: url("/images/bg-header-mobile.png");
+    }
+
+    .header {
+        height: 640px;
+    }
+
+    .art-1 {
+        height: 590px;
+        margin-bottom: 150px;
+    }
+
+    .art-2 {
+        height: 410px;
+    }
+
+    .art-3 {
+        height: auto;
+        margin-bottom: 50px;
+    }
+
+    .art-4 {
+        height: 385px;
+    }
+
+    .footer {
+        height: 420px;
+    }
+
+    .foot-grp {
+        align-items: center;
+        margin-bottom: -60px;
+    }
+
+    .btn-grp,
+    .section,
+    .conts,
+    .img-grps,
+    .footer {
+        flex-direction: column;
+    }
+
+    .left-img,
+    .dev-img {
+        height: 200px;
+    }
+
+    .art-1 .cmn-head,
+    .art-2 .cmn-head,
+    .art-3 .cmn-head,
+    .art-4 .cmn-head {
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .header .cmn-para,
+    .art-1 .cmn-para,
+    .art-2 .cmn-para,
+    .art-4 .cmn-para {
+        padding: 0 15px;
+        width: 270px;
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .logo {
+        height: 100px;
+    }
+
+    .logo-head {
+        font-size: 28px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .right-cont {
+        height: 200px;
+        padding: 0;
+    }
+
+    .sm-head {
+        margin-bottom: 5px;
+    }
+
+    .sm-para {
+        width: 280px;
+        margin-bottom: 15px;
+    }
+
+    .cmn-right-cont-1,
+    .cmn-right-cont-2,
+    .cmn-right-cont-3 {
+        height: auto;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .conts {
+        margin-bottom: 30px;
+    }
+
+    .cont-1,
+    .cont-2,
+    .cont-3 {
+        margin-bottom: 20px;
+    }
+
+    .img-grps {
+        gap: 30px;
+    }
+
+    .logos {
+        height: 35px;
+    }
+
+    .sm-logo-cont {
+        margin-bottom: -25px;
+    }
+
+    .social-grp {
+        margin-top: 30px;
+    }
+}
